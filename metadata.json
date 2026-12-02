@@ -1,0 +1,6 @@
+{
+  "name": "Kelajak Books",
+  "description": "Ziyouz.com elektron kutubxonasi asosidagi zamonaviy raqamli kutubxona — o‘zbek va jahon adabiyotini qidirish, batafsil ma’lumot ko‘rish va mutolaa qilish platformasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
