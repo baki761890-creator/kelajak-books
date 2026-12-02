@@ -22,3 +22,7 @@ View your app in AI Studio: https://ai.studio/apps/9cb0e2f6-beee-4ae8-bcd4-6a4ca
 ## Deploy to Netlify
 
 Connect the repository to Netlify and let Netlify build it using `netlify.toml`. The build publishes `dist` and deploys the API function from `netlify/functions`. Do not deploy only the `dist` folder manually, because that does not include the API function required by the catalog.
+
+## Deploy to Vercel
+
+Import the repository into Vercel. The `vercel.json` configuration builds the Vite app from `dist`, routes API requests through `api/ziyouz/[...path].ts`, and rewrites client-side routes to `index.html`.
